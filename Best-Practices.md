@@ -1,0 +1,15 @@
+The following best practices are available for TADDM:
+
+  * [Setting up a Cygwin OpenSSH Server for Windows Domains on a TADDM Gateway Server](Setting-up-a-Cygwin-OpenSSH-Server-for-Windows-Domains-on-a-TADDM-Gateway-Server)
+  * [Setting AdminInfo on a ComputerSystem](Setting-AdminInfo-on-a-ComputerSystem)
+  * [Expiring TADDM Data](Expiring-TADDM-Data)
+  * [IP Dependencies](https://github.com/TADDM/taddm-wiki/blob/master/IP%20Dependencies.pdf)
+  * [Unveiling location tagging](Unveiling-TADDM-location-tagging)
+  * [Purge Change History](Purge-Change-History)
+  * [Self Monitoring](TADDM-Self-Monitoring)
+  * [Asynchronous Discovery](Asynchronous-Discovery-(ASD))
+  * [Changing Access List Entries Programmatically](Changing-Access-List-Entries-Programmatically)
+  * [Automating Bulkload _(Script-based)_](Automating-Bulkload)
+  * [Automate downloading and import of DLAs _(Python-based)_](Automate-downloading-and-import-of-DLAs)
+  * [Business Application Mapping](Business-Application-Mapping)
+  * [Scope Management](Scope-Management)
