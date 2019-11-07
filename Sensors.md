@@ -2,3 +2,4 @@ The following sensors topics are available on this wiki:
 
 * [Sensors and Supported Target Systems](Sensors-and-Supported-Target-Systems)
 * [Generic Server Sensor (lsof)](Generic-Server-Sensor-(lsof))
+* [Enhanced CPU Discovery](Enhanced-CPU-Discovery)
