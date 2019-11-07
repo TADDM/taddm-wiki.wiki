@@ -5,3 +5,4 @@ Tivoli Application Dependency Discovery Manager delivers automated discovery and
 The following information is available on this wiki:
 * [Overview and Planning](Overview-and-Planning)
 * [Best Practices](Best-Practices)
+* [Integration Scenarios](Integration-Scenarios)
