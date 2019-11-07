@@ -53,6 +53,7 @@
 <p>
 
 * [Supported Target Systems](Sensors-and-Supported-Target-Systems)
+* [Generic Server Sensor (lsof)](Generic-Server-Sensor-(lsof))
 
 </p>
 </details>
