@@ -1,0 +1,5 @@
+This Jython script ([EnhancedCPUDiscovery.py](https://github.com/doormat18/taddm-tools/raw/master/etc/templates/commands/extension-scripts/EnhancedCPUDiscovery.py)) discovers enhanced CPU detail for Windows Server, Linux, and HP-UX targets. As of this publish date, TADDM does not discover CPU cores on these systems. Only Windows Server 2003 and 2008 are handled by this script. For Windows 2003 core discovery, a Hotfix is required to be installed on the target (KB932370). The discovery will result in a warning if it is attempted to run and that Hotfix is not applied.  
+  
+No official support. Support is provided on a best-effort basis when problems are discovered.
+
+Make sure you read and follow the [release notes](https://github.com/doormat18/taddm-tools/raw/master/etc/templates/commands/extension-scripts/EnhancedCPUDiscovery-ReleaseNotes.txt).
