@@ -6,3 +6,4 @@ The following information is available on this wiki:
 * [Overview and Planning](Overview-and-Planning)
 * [Best Practices](Best-Practices)
 * [Integration Scenarios](Integration-Scenarios)
+* [Sensors](Sensors)
