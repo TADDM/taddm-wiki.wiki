@@ -55,6 +55,7 @@
 * [Supported Target Systems](Sensors-and-Supported-Target-Systems)
 * [Generic Server Sensor (lsof)](Generic-Server-Sensor-(lsof))
 * [Enhanced CPU Discovery](Enhanced-CPU-Discovery)
+* [Discovering Batch Jobs](Discovering-Batch-Jobs-(on-Windows))
 
 </p>
 </details>
