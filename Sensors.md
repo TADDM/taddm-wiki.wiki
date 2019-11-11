@@ -5,3 +5,4 @@ The following sensors topics are available on this wiki:
 * [Enhanced CPU Discovery](Enhanced-CPU-Discovery)
 * [Discovering Batch Jobs (on Windows)](Discovering-Batch-Jobs-(on-Windows))
 * [Duplicate Reducer Discovery Extension](Duplicate-Reducer-Discovery-Extension)
+* [VMware Instance Discovery Enhancement](VMware-Instance-Discovery-Enhancement)
