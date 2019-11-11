@@ -56,6 +56,7 @@
 * [Generic Server Sensor (lsof)](Generic-Server-Sensor-(lsof))
 * [Enhanced CPU Discovery](Enhanced-CPU-Discovery)
 * [Discovering Batch Jobs](Discovering-Batch-Jobs-(on-Windows))
+* [Duplicate Reducer](Duplicate-Reducer-Discovery-Extension)
 
 </p>
 </details>
