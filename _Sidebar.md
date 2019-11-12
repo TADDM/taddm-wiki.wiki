@@ -58,6 +58,7 @@
 * [Discovering Batch Jobs](Discovering-Batch-Jobs-(on-Windows))
 * [Duplicate Reducer](Duplicate-Reducer-Discovery-Extension)
 * [VMware Instance Extention](VMware-Instance-Discovery-Enhancement)
+* [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
 
 </p>
 </details>
