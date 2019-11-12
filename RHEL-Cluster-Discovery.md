@@ -29,7 +29,11 @@ This release is provided as-is but feedback is welcome at mdavis5@us.ibm.com.
 
 **Installation**
 
-1.  Download and extract [rhel\_cluster.zip](https://github.com/doormat18/taddm-wiki/blob/master/rhel_cluster.zip) to the TADDM **dist** directory on the discovery server(s).
+1.  Download and place the following files in TADDM **dist** directory on the discovery server(s).
+    * etc/templates/commands/extension-scripts/[redhat_cluster.py](https://github.com/doormat18/taddm-tools/raw/master/etc/templates/commands/extension-scripts/redhat_cluster.py)
+    * support/bin/[rhel_cluster_ext_attrs.jy](https://github.com/doormat18/taddm-tools/raw/master/support/bin/rhel_cluster_ext_attrs.jy)
+    * support/bin/[rhel_cluster_ext_attrs.bat](https://github.com/doormat18/taddm-tools/raw/master/support/bin/rhel_cluster_ext_attrs.bat)
+
 2.  Define extended attributes by running support/bin/rhel\_cluster\_ext\_attrs.jy (this only needs done once). If the script fails, open the script to see the extended attributes and create them manually through the UI for ComputerSystemCluster. Use String for attribute type.
 3.  Add the following line to LinuxComputerSystemTemplate under etc/templates/commands  
     ```
