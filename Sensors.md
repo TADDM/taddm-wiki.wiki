@@ -7,3 +7,4 @@ The following sensors topics are available on this wiki:
 * [Duplicate Reducer Discovery Extension](Duplicate-Reducer-Discovery-Extension)
 * [VMware Instance Discovery Enhancement](VMware-Instance-Discovery-Enhancement)
 * [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
+* [Collecting certificate details with nmap](Collecting-certificate-details-with-nmap)
