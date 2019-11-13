@@ -59,6 +59,7 @@
 * [Duplicate Reducer](Duplicate-Reducer-Discovery-Extension)
 * [VMware Instance Extention](VMware-Instance-Discovery-Enhancement)
 * [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
+* [Collecting certs with nmap](Collecting-certificate-details-with-nmap)
 
 </p>
 </details>
