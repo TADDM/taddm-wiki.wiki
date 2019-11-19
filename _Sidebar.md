@@ -60,6 +60,7 @@
 * [VMware Instance Extention](VMware-Instance-Discovery-Enhancement)
 * [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
 * [Collecting certs with nmap](Collecting-certificate-details-with-nmap)
+* [MQ Discovery](MQ-Discovery)
 
 </p>
 </details>
