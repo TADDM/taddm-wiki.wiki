@@ -61,6 +61,7 @@
 * [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
 * [Collecting certs with nmap](Collecting-certificate-details-with-nmap)
 * [MQ Discovery](MQ-Discovery)
+* [Windows Discovery](Windows-Discovery)
 
 </p>
 </details>
