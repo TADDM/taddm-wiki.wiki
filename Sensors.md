@@ -9,3 +9,4 @@ The following sensors topics are available on this wiki:
 * [RHEL Cluster Discovery](RHEL-Cluster-Discovery)
 * [Collecting certificate details with nmap](Collecting-certificate-details-with-nmap)
 * [MQ Discovery](MQ-Discovery)
+* [Windows Discovery](Windows-Discovery)
