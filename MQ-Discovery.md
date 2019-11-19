@@ -76,6 +76,5 @@ Troubleshooting
 **Behavior**: Weird output or core dumps reported when running with ASD.  
 **Advice**: Make sure that you are targeting the correct installation path for MQ. See section above for setting this value.
 
-**Behavior:** Warninig message "!MQServerAgent.W.8!" shown.
-
+**Behavior:** Warning message "!MQServerAgent.W.8!" shown.
 **Advice:** This means that discovery of MQ skipped an MQ installation found in mq.ini where the version command failed. This might mean that the mq.ini file needs updated to remove the bad queue installations.
