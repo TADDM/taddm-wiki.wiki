@@ -62,6 +62,7 @@
 * [Collecting certs with nmap](Collecting-certificate-details-with-nmap)
 * [MQ Discovery](MQ-Discovery)
 * [Windows Discovery](Windows-Discovery)
+  * [WMI Permissions for Service Account](Configuring-WMI-permissions-for-a-service-account)
 
 </p>
 </details>
