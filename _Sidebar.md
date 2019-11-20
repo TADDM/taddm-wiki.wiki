@@ -66,6 +66,7 @@
 * [Oracle Discovery](Oracle-Discovery)
 * [IIS Discovery](IIS-Discovery)
 * [Ping Sensor](Ping-Sensor)
+* [Collect Config Files Recursively](Collect-Config-Files-Recursively)
 
 </p>
 </details>
