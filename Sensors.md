@@ -11,3 +11,4 @@ The following sensors topics are available on this wiki:
 * [MQ Discovery](MQ-Discovery)
 * [Windows Discovery](Windows-Discovery)
   * [Configuring WMI Permissions for a Service Account](Configuring-WMI-permissions-for-a-service-account)
+* [Oracle Discovery](Oracle-Discovery)
