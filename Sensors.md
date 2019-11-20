@@ -13,3 +13,4 @@ The following sensors topics are available on this wiki:
   * [Configuring WMI Permissions for a Service Account](Configuring-WMI-permissions-for-a-service-account)
 * [Oracle Discovery](Oracle-Discovery)
 * [IIS Discovery](IIS-Discovery)
+* [Ping Sensor](Ping-Sensor)
