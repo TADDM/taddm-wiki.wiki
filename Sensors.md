@@ -15,3 +15,4 @@ The following sensors topics are available on this wiki:
 * [IIS Discovery](IIS-Discovery)
 * [Ping Sensor](Ping-Sensor)
 * [Collect Config Files Recursively](Collect-Config-Files-Recursively)
+* [Shallow Software Server Discovery](Shallow-Software-Server-Discovery)
