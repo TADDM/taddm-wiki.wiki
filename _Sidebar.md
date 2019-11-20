@@ -65,6 +65,7 @@
   * [WMI Permissions for Service Account](Configuring-WMI-permissions-for-a-service-account)
 * [Oracle Discovery](Oracle-Discovery)
 * [IIS Discovery](IIS-Discovery)
+* [Ping Sensor](Ping-Sensor)
 
 </p>
 </details>
