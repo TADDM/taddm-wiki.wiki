@@ -67,6 +67,7 @@
 * [IIS Discovery](IIS-Discovery)
 * [Ping Sensor](Ping-Sensor)
 * [Collect Config Files Recursively](Collect-Config-Files-Recursively)
+* [Shallow Server Discovery](Shallow-Software-Server-Discovery)
 
 </p>
 </details>
