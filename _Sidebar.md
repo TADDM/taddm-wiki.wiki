@@ -64,6 +64,7 @@
 * [Windows Discovery](Windows-Discovery)
   * [WMI Permissions for Service Account](Configuring-WMI-permissions-for-a-service-account)
 * [Oracle Discovery](Oracle-Discovery)
+* [IIS-Discovery](IIS Discovery)
 
 </p>
 </details>
