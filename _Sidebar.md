@@ -70,4 +70,9 @@
 * [Shallow Server Discovery](Shallow-Software-Server-Discovery)
 
 </p>
+
+<details><summary><a href="Troubleshooting">Troubleshooting</a></summary>
+<p>
+
+</p>
 </details>
