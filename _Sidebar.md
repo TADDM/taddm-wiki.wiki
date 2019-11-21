@@ -71,8 +71,4 @@
 
 </p>
 
-<details><summary><a href="Troubleshooting">Troubleshooting</a></summary>
-<p>
-
-</p>
-</details>
+<details><summary><a href="Troubleshooting">Troubleshooting</a></summary></details>
