@@ -72,4 +72,10 @@
 </p>
 </details>
 
-<details><summary><a href="Troubleshooting">Troubleshooting</a></summary></details>
+<details><summary><a href="Troubleshooting">Troubleshooting</a></summary>
+<p>
+
+* [v7.2.2 to v7.3 Upgrade](v7.2.2-to-v7.3-Upgrade)
+
+</p>
+</details>
