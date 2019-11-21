@@ -7,3 +7,4 @@ The following information is available on this wiki:
 * [Best Practices](Best-Practices)
 * [Integration Scenarios](Integration-Scenarios)
 * [Sensors](Sensors)
+* [Troubleshooting](Troubleshooting)
