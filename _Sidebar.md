@@ -77,6 +77,7 @@
 
 * [v7.2.2 to v7.3 Upgrade](v7.2.2-to-v7.3-Upgrade)
 * [CDA2 Topology Agent](ConnectionDependencyAgent2)
+* [Exporting Discovery Errors](Exporting-Discovery-Errors)
 
 </p>
 </details>
