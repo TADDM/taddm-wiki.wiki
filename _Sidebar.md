@@ -86,7 +86,7 @@
 <details><summary><a href="Performance-and-Tuning">Performance and Tuning</a></summary>
 <p>
 
-* [Performance-Tips-and-Hints](Tips and Hints)
+* [Tips and Hints](Performance-Tips-and-Hints)
 
 </p>
 </details>
