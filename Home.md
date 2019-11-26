@@ -8,4 +8,4 @@ The following information is available on this wiki:
 * [Integration Scenarios](Integration-Scenarios)
 * [Sensors](Sensors)
 * [Troubleshooting](Troubleshooting)
-* [Performance-and-Tuning](Performance-and-Tuning)
+* [Performance and Tuning](Performance-and-Tuning)
