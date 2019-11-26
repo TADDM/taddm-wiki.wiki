@@ -31,6 +31,6 @@ When discovering network or storage devices over SNMP, it is a best practice to 
 
 Now when discovery is run against the SNMP scope set, using the SNMP profile, the session sensor will not be run.
 
-### Optimizing TADDM Discovery Through Tivoli Monitoring Performance
+### Optimizing Discovery Through Tivoli Monitoring Performance
 
 To enhance the performance of the TADDM Discovery Thru ITM feature, ITM APAR IZ63983 is required. Applying this fix will reduce the CPU and network overhead in the ITM environment while a TADDM dicovery is being performed. This enhancement will be available as part of ITM 6.2.1 FP1 and 6.2.2 FP1 IF01.
