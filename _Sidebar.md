@@ -89,6 +89,7 @@
 * [Tips and Hints](Performance-Tips-and-Hints)
 * [Sizing and Tuning](Server-Sizing-and-Tuning-Guidelines)
 * [Discovery Performance](Tuning-Discovery-Performance)
+* [Analyzing Sensor Storage](Analyzing-Sensor-Storage-Performance)
 
 </p>
 </details>
