@@ -87,6 +87,7 @@
 <p>
 
 * [Tips and Hints](Performance-Tips-and-Hints)
+* [Sizing and Tuning](Server-Sizing-and-Tuning-Guidelines)
 
 </p>
 </details>
