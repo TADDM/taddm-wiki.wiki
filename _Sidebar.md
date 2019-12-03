@@ -90,7 +90,7 @@
 * [Sizing and Tuning](Server-Sizing-and-Tuning-Guidelines)
 * [Discovery Performance](Tuning-Discovery-Performance)
 * [Analyzing Sensor Storage](Analyzing-Sensor-Storage-Performance)
-* [Database Maintenance Automation](Database-Maintenance-Automation)
+* [Database Maintenance](Database-Maintenance-Automation)
 * [Disable Software Discovery](Disable-Software-Discovery)
 
 </p>
