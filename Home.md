@@ -9,3 +9,4 @@ The following information is available on this wiki:
 * [Sensors](Sensors)
 * [Troubleshooting](Troubleshooting)
 * [Performance and Tuning](Performance-and-Tuning)
+* [Reports](Reports)
