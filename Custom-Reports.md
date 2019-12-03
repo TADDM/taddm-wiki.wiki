@@ -17,8 +17,8 @@ Tested with TADDM 7.2.2 FP2, 7.3.0.0, 7.3.0.1 (with IV73344)
 
 **These reports do not work with TADDM 7.3.0.1 that runs with Websphere Liberty Profile by default. See special note above about required APAR.**
 
-[taddm\_server\_affinity\_byScope\_withLogConn.rptdesign](https://github.com/doormat18/taddm-wiki/blob/master/taddm_server_affinity_byScope_withLogConn.rptdesign)
+[taddm\_server\_affinity\_byScope\_withLogConn.rptdesign](https://github.com/TADDM/taddm-wiki/raw/master/taddm_server_affinity_byScope_withLogConn.rptdesign)
 
 This report is similar but akes a single host as the parameter and includes business application membership. This report is only supported on TADDM 7.3. Same as above, if using 7.3.0.1 you must first install the IV73344 APAR.
 
-[taddm\_server\_affinity\_byHost\_withLogConn.rptdesign](https://github.com/doormat18/taddm-wiki/blob/master/taddm_server_affinity_byHost_withLogConn.rptdesign)
+[taddm\_server\_affinity\_byHost\_withLogConn.rptdesign](https://github.com/TADDM/taddm-wiki/raw/master/taddm_server_affinity_byHost_withLogConn.rptdesign)
