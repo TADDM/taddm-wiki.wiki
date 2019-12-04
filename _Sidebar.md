@@ -102,6 +102,7 @@
 * [Custom Reports](Custom-Reports)
 * [NetApp Reports](NetApp-BIRT-Reports)
 * [SQL Examples](SQL-Examples)
+* [Enums in Database](Representing-TADDM-enumerations-in-a-database-table)
 
 </p>
 </details>
