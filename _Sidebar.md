@@ -100,6 +100,7 @@
 <p>
 
 * [Custom Reports](Custom-Reports)
+* [NetApp Reports](NetApp-BIRT-Reports)
 
 </p>
 </details>
