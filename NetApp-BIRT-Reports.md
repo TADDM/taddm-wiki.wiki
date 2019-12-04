@@ -5,6 +5,6 @@ The purpose of this report is to be able to report hosts, their volumes and thei
 The second one lists all hosts that are being connected to NetApp box along with technology used (NFS,iSCSI).
 
   
-[netapp_filer_consumers.rptdesign](../../raw/master/netapp_filer_consumers.rptdesign)
+[netapp_filer_consumers.rptdesign](../raw/master/netapp_filer_consumers.rptdesign)
 
-[host_utilization_netapp_filer.rptdesign](../../raw/master/host_utilization_netapp_filer.rptdesign)
+[host_utilization_netapp_filer.rptdesign](../raw/master/host_utilization_netapp_filer.rptdesign)
