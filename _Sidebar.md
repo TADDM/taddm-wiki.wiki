@@ -110,5 +110,7 @@
 <details><summary><a href="Customizations">Customizations</a></summary>
 <p>
 
+* [BizApp Components in UI](Displaying-Business-Application-Components-in-the-UI)
+
 </p>
 </details>
