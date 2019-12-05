@@ -120,5 +120,6 @@
 <details><summary><a href="Tools-and-Utilities">Tools and Utilities</a></summary>
 <p>
 
+* [REST-IN-EASE](REST-IN-EASE-An-alternative-Command-Line-Interface)
 </p>
 </details>
