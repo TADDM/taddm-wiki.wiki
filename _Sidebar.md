@@ -112,6 +112,7 @@
 
 * [BizApp Components in UI](Displaying-Business-Application-Components-in-the-UI)
 * [ASD WAS dependencies](Dependencies-for-WebSphere-servers-when-using-ASD)
+* [Custom Web Pages](Adding-Static-Web-Pages-to-Web-Server)
 
 </p>
 </details>
