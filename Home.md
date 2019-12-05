@@ -10,3 +10,4 @@ The following information is available on this wiki:
 * [Troubleshooting](Troubleshooting)
 * [Performance and Tuning](Performance-and-Tuning)
 * [Reports](Reports)
+* [Customizations](Customizations)
