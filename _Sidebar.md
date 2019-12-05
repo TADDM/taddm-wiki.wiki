@@ -111,6 +111,7 @@
 <p>
 
 * [BizApp Components in UI](Displaying-Business-Application-Components-in-the-UI)
+* [ASD WAS dependencies](Dependencies-for-WebSphere-servers-when-using-ASD)
 
 </p>
 </details>
