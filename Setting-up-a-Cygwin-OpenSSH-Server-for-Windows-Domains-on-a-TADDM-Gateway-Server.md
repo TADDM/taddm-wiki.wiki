@@ -75,7 +75,7 @@ Verify that you can see the etc directory by issuing the command:
 Create a new /etc/passwd file that contains the local users and the domain account that you will use to complete TADDM discoveries. To do this step, enter the following commands at the command prompt:
 
     $ mkpasswd -l > /etc/passwd
-    $ mkpasswd -u Administrator -D ITMEXCH -S '\_' >> /etc/passwd
+    $ mkpasswd -u Administrator -D ITMEXCH -S '_' >> /etc/passwd
 
 Note that the commands are case-sensitive: the -l and -d options have different meanings than the -L and -D options. Note also that the -S option might not have an affect if there is not matching local user account. In this case, you will be able to log in via SSH without using the ITMEXCH domain and Cygwin will automatically map the user to the domain user.
 
@@ -93,7 +93,7 @@ By using this step, the local user accounts and the domain accounts are kept sep
 
 If you review the contents of the /etc/passwd file, the entry for the domain account, created with the second mkpasswd command, is the last entry in the /etc/passwd file, as shown in the following example (your file will be different):
 
-    ITMEXCH\_Administrator:unused:10500:10513:Administrator,U-ITMEXCH\\Administrator,
+    ITMEXCH_Administrator:unused:10500:10513:Administrator,U-ITMEXCH\Administrator,
     S-1-5-21-3757417154-3552349117-1967062438-500:/home/Administrator:/bin/bash
 
  The /etc/passwd file is a colon-separated list with the following definitions for each of the elements:
@@ -121,12 +121,12 @@ The important point to note is that the /etc/passwd file maps Windows user accou
 The following two commands generate the local group and domain group mappings, which are saved to the /etc/group file:
 
     $ mkgroup -l > /etc/group
-    $ mkgroup -D -S '\_' >> /etc/group
+    $ mkgroup -D -S '_' >> /etc/group
 
 The first mkgroup command with the -l option is used to generate the mapping for the local groups. The second command is used to query the domain controller to define the domain group mappings. You should be able to cross-reference column #4 from the /etc/passwd entry (GroupID: 10513 in the example) to the /etc/group entry for the Domain User group:
 
     $ grep 10513 /etc/group
-    ITMEXCH\_Domain Users:S-1-5-21-3757417154-3552349117-1967062438-513:10513:
+    ITMEXCH_Domain Users:S-1-5-21-3757417154-3552349117-1967062438-513:10513:
 
  The group entry, a colon-separated list, is made up of these parts:
 
@@ -178,13 +178,13 @@ $ ssh-host-config -y -c "ntsec tty" -u ITMEXCH\_Administrator -w <password>
 
 See the following full output of a run in interactive mode:
 
-    ITMEXCH\_Administrator@itmproc1 ~
+    ITMEXCH_Administrator@itmproc1 ~
     $ ssh-host-config
      
     *** Info: Generating missing SSH host keys
     ssh-keygen: generating new host keys: RSA DSA ECDSA ED25519
-    *** Info: Creating default /etc/ssh\_config file
-    *** Info: Creating default /etc/sshd\_config file
+    *** Info: Creating default /etc/ssh_config file
+    *** Info: Creating default /etc/sshd_config file
      
     *** Info: StrictModes is set to 'yes' by default.
     *** Info: This is the recommended setting, but it requires that the POSIX
@@ -207,11 +207,11 @@ See the following full output of a run in interactive mode:
     *** Info: Note that creating a new user requires that the current account have
     *** Info: Administrator privileges.  Should this script attempt to create a
     *** Query: new local account 'sshd'? (yes/no) yes
-    *** Info: Updating /etc/sshd\_config file
+    *** Info: Updating /etc/sshd_config file
      
     *** Query: Do you want to install sshd as a service?
     *** Query: (Say "no" if it is already installed as a service) (yes/no) yes
-    *** Query: Enter the value of CYGWIN for the daemon: \[\] ntsec tty
+    *** Query: Enter the value of CYGWIN for the daemon: [] ntsec tty
     *** Info: On Windows Server 2003, Windows Vista, and above, the
     *** Info: SYSTEM account cannot setuid to other users -- a capability
     *** Info: sshd requires.  You need to have or to create a privileged
@@ -219,7 +219,7 @@ See the following full output of a run in interactive mode:
      
     *** Info: It's not possible to use the LocalSystem account for services
     *** Info: that can change the user id without an explicit password
-    *** Info: (such as passwordless logins \[e.g. public key authentication\]
+    *** Info: (such as passwordless logins [e.g. public key authentication]
     *** Info: via sshd) when having to create the user token from scratch.
     *** Info: For more information on this requirement, see
     *** Info: [https://cygwin.com/cygwin-ug-net/ntsec.html#ntsec-nopasswd1](https://cygwin.com/cygwin-ug-net/ntsec.html#ntsec-nopasswd1)
@@ -234,27 +234,27 @@ See the following full output of a run in interactive mode:
      
     *** Info: No privileged account could be found.
      
-    *** Info: This script plans to use 'cyg\_server'.
-    *** Info: 'cyg\_server' will only be used by registered services.
+    *** Info: This script plans to use 'cyg_server'.
+    *** Info: 'cyg_server' will only be used by registered services.
     *** Query: Do you want to use a different name? (yes/no) yes
-    *** Query: Enter the new user name: ITMEXCH\_Administrator
-    *** Query: Reenter: ITMEXCH\_Administrator
+    *** Query: Enter the new user name: ITMEXCH_Administrator
+    *** Query: Reenter: ITMEXCH_Administrator
      
-    *** Warning: The specified account 'ITMEXCH\_Administrator' does not have the
+    *** Warning: The specified account 'ITMEXCH_Administrator' does not have the
     *** Warning: required permissions or group memberships. This may
     *** Warning: cause problems if not corrected; continuing...
-    *** Query: Please enter the password for user 'ITMEXCH\_Administrator':
+    *** Query: Please enter the password for user 'ITMEXCH_Administrator':
     *** Query: Reenter:
      
      
-    *** Info: The sshd service has been installed under the 'ITMEXCH\_Administrator'
-    *** Info: account.  To start the service now, call \`net start sshd' or
-    *** Info: \`cygrunsrv -S sshd'.  Otherwise, it will start automatically
+    *** Info: The sshd service has been installed under the 'ITMEXCH_Administrator'
+    *** Info: account.  To start the service now, call `net start sshd' or
+    *** Info: `cygrunsrv -S sshd'.  Otherwise, it will start automatically
     *** Info: after the next reboot.
      
     *** Info: Host configuration finished. Have fun!
      
-    ITMEXCH\_Administrator@itmproc1 ~
+    ITMEXCH_Administrator@itmproc1 ~
 
  Warning messages might be displayed about missing required privileges. You can ignore these messages if you manually added the privileges as described earlier. Unfortunately, the ssh-host-config command does not specify what other permissions are required. However, the installation will still work. You can run the services.msc command to verify the logon properties for the CYGWIN sshd service that was just created and ensure that it is set up to run as the administrative domain user.
 
@@ -266,12 +266,12 @@ or from the services.msc GUI
 
 You should now be able to log in to the system remotely by using the ssh command (or by using the open source PuTTY client), and transfer files by using the scp command (or the open source FileZilla client). You can complete a quick test locally within the Cygwin shell by using the following commands:
 
-    ITMEXCH\_Administrator@itmproc1 ~
-    $ ssh ITMEXCH\_Administrator@localhost
-    ITMEXCH\_Administrator@localhost's password:
+    ITMEXCH_Administrator@itmproc1 ~
+    $ ssh ITMEXCH_Administrator@localhost
+    ITMEXCH_Administrator@localhost's password:
     Last login: Wed Dec  8 03:20:52 2010 from 127.0.0.1
 
-    ITMEXCH\_Administrator@itmproc1 ~
+    ITMEXCH_Administrator@itmproc1 ~
     $
 
 ### Recovering from a bad installation
@@ -292,9 +292,9 @@ At this point, the new account includes the prerequisite permissions. You must r
 Note: Do not attempt to complete these steps remotely over the SSH service because the first step stops the SSH service and disconnects you.
 
     $ cygrunsrv --stop sshd
-    $ chown \[domain\_user\] /var/log/sshd.log
-    $ chown -R \[domain\_user\] /var/empty
-    $ chown \[domain\_user\] /etc/ssh*
+    $ chown [domain_user] /var/log/sshd.log
+    $ chown -R [domain_user] /var/empty
+    $ chown [domain_user] /etc/ssh*
 
  Substitute <domain\_user> with the Cygwin user name, found in column #1 from the /etc/passwd file. These commands change the ownership of the configuration and log files on the OpenSSH Server. The CYGWIN sshd service entry in the services.msc console should now be edited to change the user account that the service is running as.
 
