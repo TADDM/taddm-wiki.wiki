@@ -2,6 +2,12 @@ You should only write SQL queries against the database views that are documented
 
 The following are some example SQL queries against the TADDM data model.
 
+**How to pipe .sql files to dbquery.sh**
+
+You can take the queries below and create a .sql file on a Linux TADDM server and use the following command to execute it with the dbquery tool.
+
+    dist/bin/dbquery.sh -q -c -u administrator -p collation "`cat ~/vmware.sql`"
+
 **Querying XML Config Files**
 
 The following example shows how to query XML config files from a WebSphere cell.
@@ -140,3 +146,23 @@ This is a query that will give the cable map for discovered switches and routers
                         ON SWCSOS.INTRPK = IPTIP.PK__L2INTERFACE_C
                            AND SWCSOS.CSPK = IPTIP.PK__SYSTEM_C
     ORDER  BY SWCSOS.SWITCHNAME, SWCSOS.PORTNAME
+
+**L2 discovered ComputerSystem CIs with the same FQDN**
+
+This is a query that can be used to find potential duplicates.
+
+    SELECT T1.guid_c      AS FIRST_GUID,
+           T2.guid_c      AS SECOND_GUID,
+           T1.signature_c AS FIRST_SIG,
+           T2.signature_c AS SECOND_SIG,
+           T1.fqdn_c
+    FROM   bb_computersystem40_v T1,
+           bb_computersystem40_v T2,
+           bb_operatingsystem62_v OS1,
+           bb_operatingsystem62_v OS2
+    WHERE  T1.fqdn_c = T2.fqdn_c
+           AND T1.guid_c != T2.guid_c
+           AND T1.pk__osrunning_c = OS1.pk_c
+           AND T2.pk__osrunning_c = OS2.pk_c
+           AND OS1.osconfidence_c = 100
+           AND OS2.osconfidence_c = 100  
