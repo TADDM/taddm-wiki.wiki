@@ -266,7 +266,7 @@ The following are some guidelines for tuning DB2 databases. Refer to the followi
             1.  The default for DB2 V8 is OFF  
             2.  The default for DB2 V9 is ON  
             3.  (Important) Set this parameter to OFF until you populate your database tables as previously explained.  
-                ``UPDATE db cfg for <dbname> using AUTO\_MAINT OFF``
+                ``UPDATE db cfg for <dbname> using AUTO_MAINT OFF``
         *   Automatic table maintenance (AUTO\_TBL\_MAINT): This parameter is the parent of all table maintenance parameters (auto\_runstats, auto\_stats\_prof, auto\_prof\_upd, and auto\_reorg). When this parameter is disabled, all of its child parameters are also disabled, but their settings, as recorded in the database configuration file, do not change. When this parent parameter is enabled, recorded values for its child parameters take effect. In this way, table maintenance can be enabled or disabled globally
         *   Automatic runstats (AUTO\_RUNSTATS): This automated table maintenance parameter enables or disables automatic table runstats operations for a database. A runstats policy (a defined set of rules or guidelines) can be used to specify the automated behavior. To be enabled, this parameter must be set to ON, and its parent parameters must also be enabled
     3.  There is a program in the <TADDM\_install\_dir>/dist/support/bin directory called _gen\_db\_stats.jy_. This program outputs the database commands for either an Oracle or DB2 database to update the statistics on the TADDM tables. The following example shows how the program is used:  
