@@ -16,3 +16,4 @@ The following sensors topics are available on this wiki:
 * [Ping Sensor](Ping-Sensor)
 * [Collect Config Files Recursively](Collect-Config-Files-Recursively)
 * [Shallow Software Server Discovery](Shallow-Software-Server-Discovery)
+* [Host-Storage-Sensor](Host-Storage-Sensor)
