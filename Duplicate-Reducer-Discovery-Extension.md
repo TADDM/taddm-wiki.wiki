@@ -32,11 +32,11 @@ Release Date: September, 2018
 
  *** IMPORTANT NOTES ***
  
- The location of the tag file will differ by platform. where <name> is the
+ The location of the tag file will differ by platform, where \<name\> is the
  discovered host name of the target system.
  
- Windows: C:\.discoverytag-<name>  
- Non-Windows: /tmp/.discoverytag-<name>
+ Windows: C:\\.discoverytag-\<name\>  
+ Non-Windows: /tmp/.discoverytag-\<name\> *and* ~/.discoverytag-\<name\>
  
  The discovery service account will need read/write access to these locations
  in order for the extension to properly run. Warnings are generated during
@@ -50,7 +50,7 @@ Release Date: September, 2018
 --------------------------------------------------------------------------------
 
  System Requirements
-  - TADDM 7.3.0+ (tested on 7.3.0.3, 7.3.0.4)
+  - TADDM 7.3.0+ (tested on 7.3.0.3+)
  
  Prerequisite
  - It is recommended to do a database backup before using this discovery
