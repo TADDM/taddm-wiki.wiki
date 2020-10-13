@@ -170,7 +170,7 @@ Note that if disableDNSLookups is set to true (default is false) in collation.pr
 
 For Windows, you need to execute the taddm\_archive.bat wrapper script for jython to work properly.
 
-    bash$ ./taddmarchive.jy --help
+    bash$ ./taddm_archive.jy --help
     usage: script_name [options]  
      or: script_name [options] -H displayName|-A days [ -S -D -C -E dir]
 
