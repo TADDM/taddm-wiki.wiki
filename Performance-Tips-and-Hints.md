@@ -34,3 +34,12 @@ Now when discovery is run against the SNMP scope set, using the SNMP profile, th
 ### Optimizing Discovery Through Tivoli Monitoring Performance
 
 To enhance the performance of the TADDM Discovery Thru ITM feature, ITM APAR IZ63983 is required. Applying this fix will reduce the CPU and network overhead in the ITM environment while a TADDM dicovery is being performed. This enhancement will be available as part of ITM 6.2.1 FP1 and 6.2.2 FP1 IF01.
+
+### Get CI counts
+
+To get the count for each CI type, run the following database query. You can issue this statement directly against the database or by using `bin/dbquery.sh`.
+
+```
+select classname_x, count(*) as count from  persobj group by classname_x order by count desc
+```
+
