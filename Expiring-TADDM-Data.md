@@ -210,11 +210,8 @@ For Windows, you need to execute the taddm\_archive.bat wrapper script for jytho
     --chk_sups         Check the superiors table to ensure that the instances are  
                        not part of a naming rule  
     --skip_zos         Skip all zOS components, recommended if running z/OS DLA in
-
                        delta mode  
-                       not part of a naming rule  
     -q                 Display the SQL query used
-
     --print_laststored Display LastStored in addition to GUID and DisplayName  
     --epoch=<time>     Use specific epoch formated time instead of -A age option  
     --skip_failed=<weeks>        
