@@ -1,5 +1,5 @@
 Depending on the TADDM release, the following papers list the IBM Tivoli Application Dependency Discovery Manager (TADDM) sensors and the supported versions of target systems that they can discover:
 
-* [7.3 Sensors and Supported Target Systems](https://github.com/TADDM/taddm-wiki/raw/master/7.3%20Sensors%20and%20Supported%20Target%20Systems.pdf)
+* [7.3 Sensors and Supported Target Systems](https://github.com/TADDM/taddm-wiki/blob/master/Sensors%20and%20Supported%20Target%20Systems_7.3.pdf)
 * [7.2.2 sensors and supported target systems](../raw/master/TADDM%207.2.2%20Sensors%20and%20supported%20target%20systems.pdf)
 * [7.2.1 sensors and supported target systems](../raw/master/TADDM%207.2.1%20Sensors%20and%20supported%20target%20systems.pdf)
